@@ -52,6 +52,7 @@
 - [Editorial Workflow](https://github.com/TryGhost/Ghost-Editorial-Workflow): A workflow management tool for collaborative content creation.
 - [Zapier Integration](https://zapier.com/apps/ghost/integrations): Automate tasks by connecting Ghost with other services using Zapier.
 - [Ghost on Docker](https://hub.docker.com/_/ghost): Official Ghost Docker image for easy deployment in a containerized environment.
+- [Plandalf](https://plandalf.com/docs/websites/ghost): Adds a checkout, Buy button or deadline timer to Ghost posts and pages, paid into your own Stripe account.
 
 ## Tutorials and Guides
 
