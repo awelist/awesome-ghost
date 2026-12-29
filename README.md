@@ -1,16 +1,11 @@
-# Awesome Ghost [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Ghost
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of awesome resources, themes, plugins, and tools for the Ghost blogging platform.
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 ## Table of Contents
+
 - [Official Resources](#official-resources)
 - [Themes](#themes)
 - [Plugins](#plugins)
@@ -19,6 +14,10 @@
 - [Hosting Providers](#hosting-providers)
 - [Analytics](#analytics)
 - [Communities and Forums](#communities-and-forums)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of awesome resources, themes, plugins, and tools for the Ghost blogging platform.
 
 ## Official Resources
 
@@ -67,14 +66,16 @@
 - [How to use Code Injection](https://ghost.org/tutorials/use-code-injection-in-ghost/): Learn how-to get the most out of the code injection tool.
 - [How to Deploy Ghost with Docker](https://docs.ghost.org/install/docker/): Step-by-step guide to deploy Ghost using Docker.
 - [Ghost SEO Guide](https://ghost.org/resources/beginners-guide-to-seo/): Official guide to improving SEO on your Ghost blog.
-  
+
 ## Hosting Providers
+
 - [Ghost(Pro)](https://ghost.org/pricing/): Official managed hosting from the Ghost team.
 - [DigitalOcean](https://www.digitalocean.com/products/droplets/): Affordable cloud hosting that supports Ghost with easy 1-click installs.
 - [Magic Pages](https://magicpages.co/): A popular managed hosting service for Ghost with competitive pricing and built-in performance features.
 - [Pikapods](https://www.pikapods.com/): Affordable semi-managed hosting that supports Ghost with minimal setup.
 
 ## Analytics
+
 - [Google Analytics](https://ghost.org/integrations/google/): Official integration guide for Google Analytics.
 - [Fathom Analytics](https://usefathom.com/): A privacy-focused alternative to Google Analytics that integrates with Ghost.
 - [Plausible Analytics](https://plausible.io/): Simple and open-source analytics that integrates with Ghost.
@@ -93,4 +94,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
